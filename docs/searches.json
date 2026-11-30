@@ -28,8 +28,8 @@
     "year_min": 2021,
     "year_max": null,
     "price_min": null,
-    "price_max": null,
-    "watch_max": null,
+    "price_max": 37000,
+    "watch_max": 40000,
     "km_max": 160000,
     "power_min": null,
     "fuel": [
@@ -51,6 +51,7 @@
      "climate",
      "keyless",
      "tailgate",
+     "aux_heater",
      "seat_heat",
      "power_seats",
      "leather",
